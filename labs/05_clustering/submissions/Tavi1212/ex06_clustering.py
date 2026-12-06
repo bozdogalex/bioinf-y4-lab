@@ -86,7 +86,7 @@ if __name__ == "__main__":
         labels = DBSCAN(eps=eps, min_samples=5).fit_predict(X_scaled)
         print(f"eps={eps}: clusters={len(set(labels) - {-1})}, noise={(labels == -1).sum()}")
 
-    dbscan = DBSCAN(eps=1.8, min_samples=5)
+    dbscan = DBSCAN(eps=1.5, min_samples=5)
     df["DBSCAN_Cluster"] = dbscan.fit_predict(X_scaled)
 
     plt.figure(figsize=(8, 6))
