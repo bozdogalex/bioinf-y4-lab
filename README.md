@@ -26,7 +26,7 @@ Students with an existing private repository should use the [selective teaching-
 - 06 — WGCNA + Diseasome: [labs/06_wgcna](labs/06_wgcna)
 - 07 — Network Viz & GNN: [labs/07_network_viz](labs/07_network_viz)
 - 08 — Machine Learning: [labs/08_ML_flower](labs/08_ML_flower)
-- 09 — Drug Repurposing: [labs/09_repurposing](labs/09_repurposing)
+- 09 — Repoziționarea medicamentelor: [laborator](labs/09_repurposing) · [prezentare (PDF)](docs/presentations/09_repurposing.pdf)
 - 10 — Integrative Genomics: [labs/10_integrative](labs/10_integrative)
 - 11 — Multi‑omics + Quantum (planned; materials not yet published): [labs/11_multiomics](labs/11_multiomics)
 - 12 — Generative AI (planned; materials not yet published): [labs/12_genAI](labs/12_genAI)
