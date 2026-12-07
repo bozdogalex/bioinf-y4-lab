@@ -1,0 +1,13 @@
+disease_id,pathways,split
+D01,C01;M01,train
+D02,C02;M02,train
+D03,C03;M03,test
+D04,C04;M04,train
+D05,C01;M05,train
+D06,C02;M06,test
+D07,C03;M07,train
+D08,C04;M08,train
+D09,C01;M09,test
+D10,C02;M10,train
+D11,C03;M11,train
+D12,C04;M12,test
