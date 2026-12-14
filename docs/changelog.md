@@ -125,3 +125,7 @@ Toate schimbările notabile sunt documentate aici.
 ### Added
 -`labs/lab07_network_viz`
 -`ci.yml`
+
+## 2026-12-14
+
+- Laboratorul 10, [Genomică integrativă și gemeni digitali](../labs/10_integrative), include acum [prezentarea în limba română](presentations/10_integrative.pdf), trei demonstrații, două exerciții și un [set de date simulat](../data/sample/lab10). Comparația modelelor se poate urmări în MLflow.

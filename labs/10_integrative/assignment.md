@@ -2,7 +2,7 @@
 
 > **Predare 2026–2027** · Păstrați soluțiile și PR-urile de evaluare în repository-ul vostru **privat**, partajat cu `bozdogalex`. Trimiteți în LMS linkul către PR și SHA-ul complet al commitului. [Ghid de predare](../../docs/git-workflow.md)
 
-Folosiți [datele simulate](data/README.md) și completați cele două schelete conform [instrucțiunilor de rulare](README.md). Faceți predicția în ziua 0, iar răspunsul pe care încercați să îl anticipați este o variabilă binară înregistrată în ziua 56.
+Folosiți [datele simulate](../../data/sample/lab10/README.md) și completați cele două schelete conform [instrucțiunilor de rulare](README.md). Faceți predicția în ziua 0, iar răspunsul pe care încercați să îl anticipați este o variabilă binară înregistrată în ziua 56.
 
 ## Exercițiul 1 · Ce date avem la vizita inițială?
 
@@ -26,7 +26,7 @@ Ce s-ar schimba în interpretarea comparației dacă fiecare model ar fi evaluat
 
 ## Opțional · Când influențează o măsurătoare nouă predicția?
 
-Rulați `demo03_update_twin.py`. Folosiți predicțiile de la vizitele 1 și 2 pentru a arăta când se vede efectul primei corecții. Copiați directorul de date într-un spațiu de lucru separat, de exemplu `data/work/yourhandle/lab10`. În copia fișierului `twin_visits.csv`, modificați valoarea markerului de la vizita 2 din 11 în 16. Rulați din nou demonstrația pe copie, cu un director separat pentru rezultate.
+Rulați `demo03_update_twin.py`. Folosiți predicțiile de la vizitele 1 și 2 pentru a arăta când se vede efectul primei corecții. Copiați directorul `data/sample/lab10` într-un spațiu de lucru separat, de exemplu `data/work/yourhandle/lab10`. În copia fișierului `twin_visits.csv`, modificați valoarea markerului de la vizita 2 din 11 în 16. Rulați din nou demonstrația pe copie, cu un director separat pentru rezultate.
 
 ```bash
 python labs/10_integrative/demo03_update_twin.py --data data/work/yourhandle/lab10 --out outputs/integrative/varianta

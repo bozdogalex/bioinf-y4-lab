@@ -6,7 +6,8 @@ import numpy as np
 import pandas as pd
 from sklearn.metrics import balanced_accuracy_score, roc_auc_score
 
-DATA = Path(__file__).resolve().parent / "data"
+DATA = Path(__file__).resolve().parents[2] / "data" / "sample" / "lab10"
+DECISION_THRESHOLD = 0.5
 ASSAYS = {"genotype": 4, "rna": 8, "protein": 6, "metabolite": 4}
 RNA = [f"rna_{i:02d}" for i in range(1, ASSAYS["rna"] + 1)]
 PROTEIN = [f"protein_{i:02d}" for i in range(1, ASSAYS["protein"] + 1)]
@@ -87,7 +88,7 @@ def evaluate(test, scores, method):
     scores = np.asarray(scores)
     if scores.shape != (len(test),) or not np.isfinite(scores).all() or ((scores < 0) | (scores > 1)).any():
         raise ValueError("Pentru fiecare pacient din test este necesar un singur scor finit între 0 și 1.")
-    prediction = (scores >= 0.5).astype(int)
+    prediction = (scores >= DECISION_THRESHOLD).astype(int)
     result = test[["patient_id", "site", "response"]].assign(
         method=method, score=scores, predicted=prediction
     )

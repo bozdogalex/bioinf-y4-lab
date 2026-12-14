@@ -4,13 +4,13 @@
 
 > **Predare 2026–2027** · Păstrați soluțiile și PR-urile de evaluare în repository-ul vostru **privat**, partajat cu `bozdogalex`. Trimiteți în LMS linkul către PR și SHA-ul complet al commitului. [Ghid de predare](../../docs/git-workflow.md)
 
-[Prezentarea](../../docs/presentations/10_integrative.pdf) · [Cerințe și barem](assignment.md) · [Dicționarul de date](data/README.md)
+[Prezentarea](../../docs/presentations/10_integrative.pdf) · [Cerințe și barem](assignment.md) · [Dicționarul de date](../../data/sample/lab10/README.md)
 
 Vrem să prezicem în ziua 0 cum va răspunde fiecare pacient în ziua 56. Cât câștigăm dacă, pe lângă expresia ARN, folosim și abundența proteinelor? Din cei 120 de pacienți simulați, doar o parte au ambele analize la vizita inițială. Întâi stabilim cine intră în comparație, apoi evaluăm trei modele pe aceiași pacienți. În ultima demonstrație, urmărim cum se schimbă predicția pentru vizita următoare când primim o măsurătoare nouă.
 
 ## Rulare în Codespaces
 
-Deschideți un Codespace din repository-ul privat și rulați comenzile din rădăcina acestuia. Datele sunt incluse în laborator. Pentru rulare locală, folosiți Python 3.11 sau o versiune mai nouă și instalați dependențele cu `python -m pip install -r labs/10_integrative/requirements.txt`.
+Deschideți un Codespace din repository-ul privat și rulați comenzile din rădăcina acestuia. Datele sunt incluse în `data/sample/lab10/`. Pentru rulare locală, folosiți Python 3.11 sau o versiune mai nouă și instalați dependențele cu `python -m pip install -r labs/10_integrative/requirements.txt`.
 
 ```bash
 python labs/10_integrative/demo01_audit_assays.py

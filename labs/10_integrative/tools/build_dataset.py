@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-DATA = Path(__file__).resolve().parents[1] / "data"
+DATA = Path("outputs/integrative/regenerated")
 ASSAYS = {"genotype": 4, "rna": 8, "protein": 6, "metabolite": 4}
 RNA_GAPS = ({3, 15}, {0, 15, 19}, {1, 11, 16, 24})
 PROTEIN_GAPS = ({1, 9, 16}, {1, 4, 8, 11, 15, 20, 27}, {0, 1, 5, 8, 11, 16, 19, 23, 26, 30, 34, 37})

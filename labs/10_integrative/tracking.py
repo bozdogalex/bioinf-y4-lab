@@ -3,7 +3,7 @@ from pathlib import Path
 
 import mlflow
 
-from integrative import MODELS
+from integrative import DECISION_THRESHOLD, MODELS
 
 EXPERIMENT = "BIOINF-Y4 Lab10"
 
@@ -18,7 +18,7 @@ def log_comparison(metrics, train, test, out, tracking_dir, source):
             "test_patients": len(test),
             "split_unit": "patient",
             "assay_visit": "baseline",
-            "decision_threshold": 0.5,
+            "decision_threshold": DECISION_THRESHOLD,
         })
         mlflow.log_dict({
             "train_patient_ids": sorted(train.patient_id.tolist()),
@@ -31,7 +31,7 @@ def log_comparison(metrics, train, test, out, tracking_dir, source):
                 mlflow.log_params({
                     "features": ",".join(MODELS[row.method]),
                     "feature_count": len(MODELS[row.method]),
-                    "ranker": "logistic_regression",
+                    "classifier": "logistic_regression",
                 })
                 mlflow.log_metrics({
                     "roc_auc": row.roc_auc,
